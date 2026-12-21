@@ -1,0 +1,12 @@
+services:
+  proposal-copilot:
+    build: .
+    container_name: empowrd-proposal-copilot
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./storage:/app/storage
+      - ./data:/app/data:ro
+    restart: unless-stopped

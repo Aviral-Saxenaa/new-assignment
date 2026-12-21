@@ -1,0 +1,24 @@
+# Core API & config
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# LLM API (Groq primary; local ChromaDB embeddings mean no extra embedding key needed)
+groq>=0.13.0,<1.0.0
+# Optional: uncomment openai if you want to point at xAI Grok (https://api.x.ai/v1) or OpenAI
+# openai>=1.55.0,<2.0.0
+
+# Vector DB (RAG with metadata filtering)
+chromadb>=0.6.0,<1.0.0
+
+# Slack Bot SDK (Socket Mode + Web API + files_upload_v2)
+slack-sdk>=3.33.0,<4.0.0
+
+# Document generation
+python-docx>=1.1.2,<2.0.0
+
+# Testing & HTTP client
+httpx>=0.27.0,<1.0.0
+pytest>=8.3.0,<9.0.0

@@ -12,6 +12,7 @@ groq>=0.13.0,<1.0.0
 
 # Vector DB (RAG with metadata filtering)
 chromadb>=0.6.0,<1.0.0
+tokenizers>=0.13.2,<1.0.0
 
 # Slack Bot SDK (Socket Mode + Web API + files_upload_v2)
 slack-sdk>=3.33.0,<4.0.0
